@@ -1,4 +1,4 @@
 module.exports = {
-  mongoURI: "mongodb+srv://dave123:dave123@addressbook-1l4ir.mongodb.net/test?retryWrites=true",
-  secretOrKey: "secret" 
+  mongoURI: "mongodb+srv://<user>:<password>@cluster0.mongodb.net/<db>?retryWrites=true",
+  secretOrKey: "<your-jwt-secret>" 
 };
